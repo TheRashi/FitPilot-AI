@@ -1,0 +1,4 @@
+{'Name': 'Rashi', 'Age': 22, 'Height': 157.48, 'Weight': 50.6, 'Goal': 'get fitter', 'BMI': 20.4, 'BMI_Category': 'Normal Weight', 'Recommendation': 'You should focus on improving your cardiovascular fitness through aerobic exercise.'}
+{'Name': 'Yashvi', 'Age': 23, 'Height': 159.0, 'Weight': 55.0, 'Goal': 'build muscle', 'BMI': 21.76, 'BMI_Category': 'Normal Weight', 'Recommendation': 'You should focus on building muscle through resistance training.'}
+{'Name': 'Sanskar', 'Age': 25, 'Height': 165.0, 'Weight': 68.0, 'Goal': 'build muscle', 'BMI': 24.98, 'BMI_Category': 'Normal Weight', 'Recommendation': 'You should focus on building muscle through resistance training.'}
+{'Name': 'Shaurya', 'Age': 20, 'Height': 167.76, 'Weight': 80.0, 'Goal': 'lose weight', 'BMI': 28.43, 'BMI_Category': 'Overweight', 'Recommendation': 'You should focus on losing weight through diet and exercise.'}
